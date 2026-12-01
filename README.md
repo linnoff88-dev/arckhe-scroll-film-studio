@@ -1,105 +1,103 @@
-ï»¿# Scroll-Film Studio
+[![arckhe-scroll-film-studio — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-scroll-film-studio/)
 
-Uma skill para criar sites cARCKHÉtogrêÂ¡ficos em que a pêÂ¡gina inteira se comporta como um filme contêÂ­nuo controlado pelo scroll.
+# Scroll-Film Studio
 
-> **Isto nêÂ£o êÂ© um template de site.** êâ° uma skill: um pacote de instruêÂ§êÂµes, referêÂªncias e scripts que ensina um agente de IA a executar um processo especializado de ponta a ponta.
+Uma skill para criar sites carckhetográficos em que a página inteira se comporta como um filme contínuo controlado pelo scroll.
 
-## ê°Å¸ââ Guia de uso
+> **Isto não é um template de site.** É uma skill: um pacote de instruções, referências e scripts que ensina um agente de IA a executar um processo especializado de ponta a ponta.
 
-Guia completo, com visêÂ£o geral e passo a passo: **https://linnoff88-dev.github.io/arckhe-/guia/**
+## 📖 Guia de uso
 
-## O que êÂ© uma skill?
+Guia completo, com visão geral e passo a passo: **https://linnoff88-dev.github.io/arckhe-scroll-film-studio/guia/**
 
-Uma skill êÂ© uma pasta autocontida que amplia a capacidade de um agente como o Codex. O arquivo `SKILL.md` informa quando a skill deve ser acionada e descreve o fluxo de trabalho. Arquivos complementares fornecem conhecimento detalhado e automaêÂ§êÂµes reutilizêÂ¡veis:
+## O que é uma skill?
+
+Uma skill é uma pasta autocontida que amplia a capacidade de um agente como o Codex. O arquivo `SKILL.md` informa quando a skill deve ser acionada e descreve o fluxo de trabalho. Arquivos complementares fornecem conhecimento detalhado e automações reutilizáveis:
 
 ```text
-skills/scroll-film-studio/
-ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md          # gatilhos, decisêÂµes e processo principal
-ê¢âÅê¢ââ¬ê¢ââ¬ agents/           # metadados exibidos na interface do Codex
-ê¢âÅê¢ââ¬ê¢ââ¬ references/       # leis de movimento, continuidade e acabamento
-ê¢ââê¢ââ¬ê¢ââ¬ scripts/          # montagem, validaêÂ§êÂ£o, screenshots e geraêÂ§êÂ£o encadeada
+skills/arckhe-scroll-film-studio/
+├── SKILL.md          # gatilhos, decisões e processo principal
+├── agents/           # metadados exibidos na interface do Codex
+├── references/       # leis de movimento, continuidade e acabamento
+└── scripts/          # montagem, validação, screenshots e geração encadeada
 ```
 
-Ao receber um pedido como ê¢â¬Åcrie um site cARCKHÉtogrêÂ¡fico controlado pelo scrollê¢â¬Â, o agente carrega esta skill, conduz uma entrevista curta, propêÂµe conceitos criativos, define a direêÂ§êÂ£o visual, constrêÂ³i o site e valida o resultado.
+Ao receber um pedido como “crie um site carckhetográfico controlado pelo scroll”, o agente carrega esta skill, conduz uma entrevista curta, propõe conceitos criativos, define a direção visual, constrói o site e valida o resultado.
 
 ## O que esta skill faz
 
-- Conduz o briefing e apresenta de dois a trêÂªs conceitos nomeados antes da construêÂ§êÂ£o.
-- Cria uma direêÂ§êÂ£o de arte prêÂ³pria para cada marca.
-- Oferece dois caminhos de produêÂ§êÂ£o:
-  - **Lane A ê¢â¬â pure code:** GSAP, ScrollTrigger e Lenis, sem geraêÂ§êÂ£o de vêÂ­deo.
-  - **Lane B ê¢â¬â cARCKHÉtic footage:** filme gerado em clipes encadeados, com continuidade verificada.
-- Inclui gates para vetor de cêÂ¢mera, continuidade, copy, montagem e captura visual.
+- Conduz o briefing e apresenta de dois a três conceitos nomeados antes da construção.
+- Cria uma direção de arte própria para cada marca.
+- Oferece dois caminhos de produção:
+  - **Lane A — pure code:** GSAP, ScrollTrigger e Lenis, sem geração de vídeo.
+  - **Lane B — carckhetic footage:** filme gerado em clipes encadeados, com continuidade verificada.
+- Inclui gates para vetor de câmera, continuidade, copy, montagem e captura visual.
 - Define requisitos de performance, acessibilidade, responsividade e acabamento.
 
-## InstalaêÂ§êÂ£o no Codex
+## Instalação no Codex
 
-Clone o repositêÂ³rio e conecte a pasta da skill ao diretêÂ³rio de skills do Codex:
+Clone o repositório e conecte a pasta da skill ao diretório de skills do Codex:
 
 ```bash
-git clone https://github.com/linnoff88-dev/scroll-film-studio.git
+git clone https://github.com/linnoff88-dev/arckhe-scroll-film-studio.git
 mkdir -p ~/.codex/skills
-ln -s "$(pwd)/scroll-film-studio/skills/scroll-film-studio" \
+ln -s "$(pwd)/arckhe-scroll-film-studio/skills/scroll-film-studio" \
   ~/.codex/skills/scroll-film-studio
 ```
 
-Reinicie a sessêÂ£o do Codex para que a nova skill seja descoberta.
+Reinicie a sessão do Codex para que a nova skill seja descoberta.
 
 ## Como usar
 
 Invoque a skill explicitamente:
 
 ```text
-Use $scroll-film-studio para criar um site cARCKHÉtogrêÂ¡fico contêÂ­nuo
+Use $scroll-film-studio para criar um site carckhetográfico contínuo
 controlado pelo scroll para a minha marca.
 ```
 
-Ou descreva naturalmente um pedido compatêÂ­vel:
+Ou descreva naturalmente um pedido compatível:
 
 ```text
-Quero um site premium de scrollytelling em uma tomada contêÂ­nua.
+Quero um site premium de scrollytelling em uma tomada contínua.
 ```
 
-A skill comeêÂ§a pelo briefing e, por padrêÂ£o, oferece a modalidade pure code, que nêÂ£o exige contas ou crêÂ©ditos externos. A modalidade com footage sêÂ³ êÂ© usada quando vocêÂª opta por ela e fornece acesso ao seu prêÂ³prio mecanismo de geraêÂ§êÂ£o de vêÂ­deo.
+A skill começa pelo briefing e, por padrão, oferece a modalidade pure code, que não exige contas ou créditos externos. A modalidade com footage só é usada quando você opta por ela e fornece acesso ao seu próprio mecanismo de geração de vídeo.
 
 ## Requisitos
 
 Para a Lane A:
 
 - navegador moderno;
-- Node.js para os scripts de verificaêÂ§êÂ£o;
+- Node.js para os scripts de verificação;
 - Chrome ou Chromium para capturas automatizadas.
 
-Para a Lane B, alêÂ©m dos itens acima:
+Para a Lane B, além dos itens acima:
 
 - FFmpeg;
-- uma conta prêÂ³pria e crêÂ©ditos em um provedor compatêÂ­vel;
-- credenciais configuradas localmente, nunca versionadas no repositêÂ³rio.
+- uma conta própria e créditos em um provedor compatível;
+- credenciais configuradas localmente, nunca versionadas no repositório.
 
-As dependêÂªncias Node dos scripts ficam em `skills/scroll-film-studio/scripts/package.json`.
+As dependências Node dos scripts ficam em `skills/arckhe-scroll-film-studio/scripts/package.json`.
 
-## Estrutura têÂ©cnica
+## Estrutura técnica
 
-| Caminho | FunêÂ§êÂ£o |
+| Caminho | Função |
 |---|---|
-| `SKILL.md` | Processo completo, gatilhos e regras de decisêÂ£o |
-| `references/engine.md` | Arquitetura de scroll, renderizaêÂ§êÂ£o e performance |
-| `references/playbook.md` | ProduêÂ§êÂ£o e encadeamento do filme cARCKHÉtogrêÂ¡fico |
-| `references/finishing.md` | RevisêÂ£o visual, acessibilidade e acabamento |
-| `scripts/vector-check.py` | Audita a direêÂ§êÂ£o de cêÂ¢mera do storyboard |
+| `SKILL.md` | Processo completo, gatilhos e regras de decisão |
+| `references/engine.md` | Arquitetura de scroll, renderização e performance |
+| `references/playbook.md` | Produção e encadeamento do filme carckhetográfico |
+| `references/finishing.md` | Revisão visual, acessibilidade e acabamento |
+| `scripts/vector-check.py` | Audita a direção de câmera do storyboard |
 | `scripts/continuity-gate.sh` | Detecta quebras dentro dos clipes |
 | `scripts/assemble.sh` | Monta e extrai os frames finais |
 | `scripts/copy-gate.js` | Bloqueia copy metanarrativa e placeholders |
-| `scripts/verify.js` | Captura e mede o comportamento da pêÂ¡gina |
+| `scripts/verify.js` | Captura e mede o comportamento da página |
 
-## SeguranêÂ§a
+## Segurança
 
-O repositêÂ³rio nêÂ£o contêÂ©m chaves. Para provedores externos, configure as credenciais apenas por variêÂ¡veis de ambiente ou arquivos locais ignorados pelo Git.
+O repositório não contém chaves. Para provedores externos, configure as credenciais apenas por variáveis de ambiente ou arquivos locais ignorados pelo Git.
 
-## LicenêÂ§a
+## Licença
 
-Ainda nêÂ£o definida.
-
----
-
-Projeto  - ARCKHÉe
+Ainda não definida.
