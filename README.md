@@ -2,7 +2,7 @@
 
 # Scroll-Film Studio
 
-Uma skill para criar sites carckhetográficos em que a página inteira se comporta como um filme contínuo controlado pelo scroll.
+Uma skill para criar sites cinematográficos em que a página inteira se comporta como um filme contínuo controlado pelo scroll.
 
 > **Isto não é um template de site.** É uma skill: um pacote de instruções, referências e scripts que ensina um agente de IA a executar um processo especializado de ponta a ponta.
 
@@ -22,7 +22,7 @@ skills/arckhe-scroll-film-studio/
 └── scripts/          # montagem, validação, screenshots e geração encadeada
 ```
 
-Ao receber um pedido como “crie um site carckhetográfico controlado pelo scroll”, o agente carrega esta skill, conduz uma entrevista curta, propõe conceitos criativos, define a direção visual, constrói o site e valida o resultado.
+Ao receber um pedido como “crie um site cinematográfico controlado pelo scroll”, o agente carrega esta skill, conduz uma entrevista curta, propõe conceitos criativos, define a direção visual, constrói o site e valida o resultado.
 
 ## O que esta skill faz
 
@@ -30,7 +30,7 @@ Ao receber um pedido como “crie um site carckhetográfico controlado pelo scro
 - Cria uma direção de arte própria para cada marca.
 - Oferece dois caminhos de produção:
   - **Lane A — pure code:** GSAP, ScrollTrigger e Lenis, sem geração de vídeo.
-  - **Lane B — carckhetic footage:** filme gerado em clipes encadeados, com continuidade verificada.
+  - **Lane B — cinematic footage:** filme gerado em clipes encadeados, com continuidade verificada.
 - Inclui gates para vetor de câmera, continuidade, copy, montagem e captura visual.
 - Define requisitos de performance, acessibilidade, responsividade e acabamento.
 
@@ -52,7 +52,7 @@ Reinicie a sessão do Codex para que a nova skill seja descoberta.
 Invoque a skill explicitamente:
 
 ```text
-Use $scroll-film-studio para criar um site carckhetográfico contínuo
+Use $scroll-film-studio para criar um site cinematográfico contínuo
 controlado pelo scroll para a minha marca.
 ```
 
@@ -86,7 +86,7 @@ As dependências Node dos scripts ficam em `skills/arckhe-scroll-film-studio/scr
 |---|---|
 | `SKILL.md` | Processo completo, gatilhos e regras de decisão |
 | `references/engine.md` | Arquitetura de scroll, renderização e performance |
-| `references/playbook.md` | Produção e encadeamento do filme carckhetográfico |
+| `references/playbook.md` | Produção e encadeamento do filme cinematográfico |
 | `references/finishing.md` | Revisão visual, acessibilidade e acabamento |
 | `scripts/vector-check.py` | Audita a direção de câmera do storyboard |
 | `scripts/continuity-gate.sh` | Detecta quebras dentro dos clipes |
