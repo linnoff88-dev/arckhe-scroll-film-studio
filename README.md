@@ -1,4 +1,4 @@
-[![arckhe-scroll-film-studio — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-scroll-film-studio/)
+[![arckhe-scroll-film-studio — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-scroll-film-studio/guia/)
 
 # Scroll-Film Studio
 
